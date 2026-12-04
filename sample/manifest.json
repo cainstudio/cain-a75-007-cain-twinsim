@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 13079,
+      "sha256": "44bd4a3329a33b7d6f54c11713b154efc35067240fdc7c69ea1f921a8743e84e"
+    },
+    "report.md": {
+      "bytes": 2301,
+      "sha256": "a10de26848e918df2d65ee3f61107a07fad794c5deca448390fbcf6323d8bbac"
+    }
+  },
+  "created_at": "2026-12-04T11:10:10Z",
+  "engine": "physical_twin",
+  "engine_module": "cain_a75_engines/physicaltwin/engine.py",
+  "name": "Physical Action Twin Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-007",
+  "status": "DELIVERABLE"
+}
